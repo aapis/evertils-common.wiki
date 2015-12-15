@@ -11,3 +11,4 @@
 ## Bug fixes
 
 * Attaching files throws an error that class EvernoteENML is not found
+* Missing notifaction library, calls to Notify.* fail
