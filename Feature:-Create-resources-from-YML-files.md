@@ -13,5 +13,5 @@ evertils.create_note_from('/path/to/note.yml')
 evertils.create_stack_from('/path/to/stack.yml')
 
 # create a notebook from a YML schema file
-evertils.create_notebook_from('/path/to/notebook.yml')
+evertils.create_notebooks_from('/path/to/notebook.yml')
 ```
