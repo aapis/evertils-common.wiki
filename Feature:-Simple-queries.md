@@ -1,5 +1,7 @@
 Simple queries are wrappers for some commonly used functions.
 
+**Note**: requires evertils-common 0.2.0.
+
 ## Examples
 
 ```ruby
