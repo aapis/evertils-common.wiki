@@ -1,5 +1,7 @@
 See [this gist](https://gist.github.com/aapis/d55be9a7629a484116f8) for required fields within each YML file type.
 
+**Note**: requires evertils-common 0.2.0.
+
 ```ruby
 require 'evertils-common'
 
