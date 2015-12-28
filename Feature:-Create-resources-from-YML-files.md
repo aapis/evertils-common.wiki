@@ -6,7 +6,7 @@ See [this gist](https://gist.github.com/aapis/d55be9a7629a484116f8) for required
 require 'evertils-common'
 
 # instantiate the library and connect to your Evernote account
-evertils = Evertils::Common::Evernote.new
+evertils = Evertils::Common::Query::Simple.new
 
 # create a new note from a stack
 evertils.create_note_from('/path/to/note.yml')
